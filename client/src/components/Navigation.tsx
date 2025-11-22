@@ -14,23 +14,22 @@ export default function Navigation() {
   };
 
   const navLinks = [
-    { label: 'Home', id: 'home' },
-    { label: 'About', id: 'about' },
-    { label: 'Services', id: 'services' },
-    { label: 'Portfolio', id: 'portfolio' },
-    { label: 'Contact', id: 'contact' },
+    { label: 'Services', id: 'about' },
+    { label: 'Works', id: 'portfolio' },
+    { label: 'Experience', id: 'experience' },
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-foreground border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <button
             onClick={() => scrollToSection('home')}
-            className="text-xl font-bold text-background hover-elevate px-3 py-2 rounded-md transition-colors"
+            className="text-2xl font-bold text-foreground hover-elevate px-3 py-2 rounded-md transition-colors"
             data-testid="link-home"
+            style={{ fontFamily: 'Poppins, sans-serif', fontStyle: 'italic' }}
           >
-            Samuel Ebbah
+            Samuel
           </button>
 
           <div className="hidden md:flex items-center gap-1">
@@ -38,20 +37,27 @@ export default function Navigation() {
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="text-background hover-elevate px-4 py-2 rounded-md transition-colors text-sm font-medium relative group"
+                className="text-foreground hover-elevate px-4 py-2 rounded-md transition-colors text-sm font-medium"
                 data-testid={`link-${link.id}`}
               >
                 {link.label}
-                <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary group-hover:w-3/4 transition-all duration-300" />
               </button>
             ))}
+          </div>
+
+          <div className="hidden md:flex items-center gap-4">
+            <span className="text-sm text-muted-foreground">+001 (313) 343 478</span>
             <Button
               onClick={() => scrollToSection('contact')}
-              variant="default"
-              className="ml-4"
-              data-testid="button-hire"
+              variant="outline"
+              size="icon"
+              className="rounded-full"
+              data-testid="button-contact-icon"
             >
-              Hire Me
+              <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+              </svg>
             </Button>
           </div>
 
@@ -59,7 +65,7 @@ export default function Navigation() {
             size="icon"
             variant="ghost"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden text-background"
+            className="md:hidden"
             data-testid="button-menu-toggle"
           >
             {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -72,20 +78,12 @@ export default function Navigation() {
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="block w-full text-left text-background hover-elevate px-4 py-2 rounded-md transition-colors text-sm font-medium"
+                className="block w-full text-left hover-elevate px-4 py-2 rounded-md transition-colors text-sm font-medium"
                 data-testid={`link-mobile-${link.id}`}
               >
                 {link.label}
               </button>
             ))}
-            <Button
-              onClick={() => scrollToSection('contact')}
-              variant="default"
-              className="w-full mt-2"
-              data-testid="button-hire-mobile"
-            >
-              Hire Me
-            </Button>
           </div>
         )}
       </div>
