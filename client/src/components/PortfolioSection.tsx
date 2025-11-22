@@ -11,19 +11,16 @@ export default function PortfolioSection() {
       title: 'Mobile App Development',
       subtitle: 'E-Commerce Platform',
       image: mobileAppImage,
-      accentColor: 'border-red-500/50',
     },
     {
       title: 'Web Application',
       subtitle: 'SaaS Dashboard',
       image: webAppImage,
-      accentColor: 'border-red-600/50',
     },
     {
       title: 'Automation System',
       subtitle: 'Workflow Integration',
       image: automationImage,
-      accentColor: 'border-red-700/50',
     },
   ];
 
@@ -46,7 +43,7 @@ export default function PortfolioSection() {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className={`overflow-hidden hover-elevate active-elevate-2 transition-all cursor-pointer group border-2 ${project.accentColor}`}
+              className="overflow-hidden hover-elevate active-elevate-2 transition-all cursor-pointer group border-2 border-primary/30"
               data-testid={`card-project-${index}`}
             >
               <CardContent className="p-6">
