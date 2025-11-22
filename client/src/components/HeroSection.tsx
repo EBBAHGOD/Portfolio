@@ -1,6 +1,8 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
 import profileImage from '@assets/generated_images/professional_developer_headshot.png';
+import { BrushstrokeDecoration } from './BrushstrokeDecoration';
 
 export default function HeroSection() {
   const scrollToSection = (id: string) => {
@@ -16,81 +18,49 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <div>
-              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-4">
-                Hey There,
-                <br />
-                I'm <span className="text-primary">Samuel</span>
+              <Badge variant="outline" className="mb-6 border-primary/50 text-primary">
+                10+ Years Experience
+              </Badge>
+              <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
+                Crafting Apps, Automations, and{' '}
+                <span className="text-primary">Seamless User Experiences</span>
               </h1>
-              <div className="w-24 h-1 bg-primary rounded-full mb-6" />
             </div>
 
             <p className="text-xl text-muted-foreground leading-relaxed">
-              I design beautifully simple things. And I love what I do.
+              Full-stack developer specializing in mobile and web applications with a passion for creating intuitive, high-performance solutions.
             </p>
 
-            <p className="text-lg text-muted-foreground" data-testid="text-email">
-              samuel.ebbah@example.com
-            </p>
-
-            <div className="pt-6">
-              <div className="inline-block">
-                <div className="text-6xl font-bold text-foreground mb-2" data-testid="text-years">
-                  10+
+            <div className="grid grid-cols-2 gap-8 pt-6">
+              <div>
+                <div className="text-5xl font-bold text-foreground mb-2" data-testid="text-projects">
+                  285+
                 </div>
                 <div className="text-sm text-muted-foreground uppercase tracking-wider">
-                  Years Experience
+                  Projects
+                </div>
+              </div>
+              <div>
+                <div className="text-5xl font-bold text-foreground mb-2" data-testid="text-clients">
+                  190+
+                </div>
+                <div className="text-sm text-muted-foreground uppercase tracking-wider">
+                  Clients
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="relative">
-            <div className="relative z-10">
-              <svg
-                className="absolute -left-8 -top-8 w-[120%] h-[120%] -z-10"
-                viewBox="0 0 400 500"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M50 250 Q 100 150, 200 200 T 350 250"
-                  stroke="hsl(var(--primary))"
-                  strokeWidth="40"
-                  strokeLinecap="round"
-                  opacity="0.2"
-                />
-                <path
-                  d="M80 300 Q 150 250, 220 280 T 320 320"
-                  stroke="hsl(var(--primary))"
-                  strokeWidth="35"
-                  strokeLinecap="round"
-                  opacity="0.15"
-                />
-              </svg>
-              
-              <div className="aspect-square rounded-full overflow-hidden border-8 border-primary relative">
+          <div className="relative flex items-center justify-center">
+            <div className="relative w-[400px] h-[400px]">
+              <BrushstrokeDecoration />
+              <div className="relative z-10 w-full h-full rounded-full overflow-hidden border-8 border-primary shadow-2xl">
                 <img
                   src={profileImage}
                   alt="Samuel Ebbah"
                   className="w-full h-full object-cover"
                   data-testid="img-profile"
                 />
-              </div>
-            </div>
-
-            <div className="absolute -bottom-8 -right-8 bg-card p-6 rounded-lg border-2 border-primary shadow-lg">
-              <div className="text-center">
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-2">
-                  <svg className="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
-                  </svg>
-                </div>
-                <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">
-                  IDF Certified
-                </p>
-                <p className="text-sm font-semibold text-foreground">
-                  Professional UI/UX Designer
-                </p>
               </div>
             </div>
           </div>
