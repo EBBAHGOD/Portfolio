@@ -44,10 +44,8 @@ async function getResendClient() {
     apiKey = connectionSettings.settings.api_key;
   } else {
     // Local environment - use .env file
-    apiKey = process.env.RESEND_API_KEY;
-    if (!apiKey) {
-      throw new Error("RESEND_API_KEY not found in .env file");
-    }
+    const apiKey = connectionSettings.settings.api_key as string;
+return new Resend(apiKey);
   }
 
   return new Resend(apiKey);
