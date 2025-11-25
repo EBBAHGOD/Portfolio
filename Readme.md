@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a personal portfolio website for Samuel Ebbah, a full-stack web and mobile app developer. The application showcases professional experience, projects, services, and client testimonials through a modern, single-page design. Built as a React-based single-page application with Express backend, it features a dark theme with bold red accents (#DC2626) and emphasizes clean, professional presentation of development work.
+This is a personal portfolio website for me, a full-stack web and mobile app developer. The application showcases professional experience, projects, services, and client testimonials through a modern, single-page design. Built as a React-based single-page application with Express backend, it features a dark theme with bold red accents (#DC2626) and emphasizes clean, professional presentation of development work.
 
 ## User Preferences
 
