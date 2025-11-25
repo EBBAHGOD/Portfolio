@@ -5,26 +5,19 @@ import { Quote } from 'lucide-react';
 export default function TestimonialsSection() {
   const testimonials = [
     {
-      name: 'John Almandine',
-      role: 'CEO, TechCorp',
-      content: 'I enjoyed working with Samuel. He is very talented and professional designer. I recommend him for any web design project.',
+      name: 'Ezekiel Obuobisa',
+      role: 'LMI Digital',
+      content: 'I am pleased to recommend Samuel. Samuel is a dedicated and reliable individual who consistently demonstrates professionalism, strong work ethic, and excellent problem-solving skills. I am confident he will bring value and commitment to any role or opportunity he pursues.',
       avatar: '',
-      initials: 'JA',
+      initials: 'EAO',
     },
     {
-      name: 'Natasha Romanoff',
-      role: 'Product Manager',
-      content: 'Outstanding work! Samuel delivered exactly what we needed and exceeded our expectations. His attention to detail is remarkable.',
-      avatar: '',
-      initials: 'NR',
+      name: 'Karikari Wiafe',
+      role: 'Heidelberg Materials Digital Hub',
+      content: 'Learned a lot in the process while working with Ebbah on a side project. He’s an creative individual',
+      initials: 'KW',
     },
-    {
-      name: 'Sarah Johnson',
-      role: 'Startup Founder',
-      content: 'Working with Samuel was a game-changer for our business. He transformed our ideas into beautiful, functional applications.',
-      avatar: '',
-      initials: 'SJ',
-    },
+    
   ];
 
   return (
@@ -32,12 +25,11 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold text-foreground mb-4">
-            People talk <span className="text-primary">about us</span>
+            What people  <span className="text-primary">say</span>
           </h2>
           <div className="w-20 h-1 bg-primary rounded-full mx-auto mb-6" />
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            I got a job that helps me learn. And with good people. That
-            's already everything I could have asked for.
+            Their words, not mine
           </p>
         </div>
 

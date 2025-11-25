@@ -3,23 +3,18 @@ import { Briefcase } from 'lucide-react';
 
 export default function ExperienceSection() {
   const experiences = [
+    
     {
-      role: 'Self-Employed, Brisbane',
-      period: 'May 2016 - Oct 2021',
-      title: 'Visual Designer',
-      description: 'A visual designer dsigns for a variety of platoforms, may include internet and internet sites, games, movies, kiosks and wearbies. In short, they create the concepts.',
+      role: 'Ghana National Petroleum corporation',
+      period: 'Nov 2024 - Sept 2025',
+      title: 'IT support',
+      description: 'resolved 30+ weekly IT support tickets, assisted the helpdesk team, maintained hardware and network systems, and supported data collection, cleaning, and entry to ensure accurate and efficient internal operations.',
     },
     {
-      role: 'New Man Services',
-      period: 'Jan 17 - Now 2019',
-      title: 'UI/UX Designer',
-      description: 'Use tracking design to bridge marketing gaps. UI/UX software engineers work to craft interfaces that speak to users.',
-    },
-    {
-      role: 'Global Solution',
-      period: 'Feb 2015 - May 2016',
-      title: 'Sr. Product Designer',
-      description: 'East Product Photography Courses. Get a better photographer ideas. Create. Grow. Share. Full Access. Support 24/7.',
+      role: 'Ghana National Gas Company',
+      period: 'Sep 2022 - Dec 2022',
+      title: 'IT support',
+      description: 'Monitored system performance through SCADA, supported network troubleshooting, and worked with senior engineers to optimize system parameters for improved reliability',
     },
   ];
 

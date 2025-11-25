@@ -2,9 +2,9 @@ import { Monitor, Smartphone, Box } from 'lucide-react';
 
 export default function AboutSection() {
   const services = [
-    { icon: Monitor, label: 'Website Design', count: '76 Projects' },
-    { icon: Smartphone, label: 'Mobile App Design', count: '63 Projects' },
-    { icon: Box, label: 'Brand Identity', count: '47 Projects' },
+    { icon: Monitor, label: 'Website Design', count: '15 Projects' },
+    { icon: Smartphone, label: 'Mobile App Design', count: '9 Projects' },
+    { icon: Box, label: 'Brand Identity', count: '3 Projects' },
   ];
 
   return (
@@ -36,23 +36,21 @@ export default function AboutSection() {
             </div>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I will help you with finding a solution and solve your problems. We use process design to create digital products. Beside that also help their business.
+I build modern web and mobile apps, and I help companies automate their workflows to save time and improve productivity.
             </p>
 
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              We use process design to create digital products. Beside that also help their business.
-            </p>
+            
 
             <div className="grid grid-cols-2 gap-8 pt-8">
               <div className="text-center p-6 bg-card rounded-lg border border-card-border">
                 <div className="text-5xl font-bold text-primary mb-2" data-testid="text-projects">
-                  285+
+                  30+
                 </div>
                 <div className="text-sm text-muted-foreground">Project Completed</div>
               </div>
               <div className="text-center p-6 bg-card rounded-lg border border-card-border">
                 <div className="text-5xl font-bold text-primary mb-2" data-testid="text-clients">
-                  190+
+                  5+
                 </div>
                 <div className="text-sm text-muted-foreground">Happy Clients</div>
               </div>

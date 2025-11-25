@@ -3,25 +3,50 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { useToast } from '@/hooks/use-toast';
-import { Github, Linkedin, Twitter, Mail } from 'lucide-react';
+import { Github, Linkedin, Twitter, Mail, Loader } from 'lucide-react';
 
 export default function ContactSection() {
   const { toast } = useToast();
   const [email, setEmail] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log('Email submitted:', email);
+ const [isLoading, setIsLoading] = useState(false);
+
+const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault();
+  setIsLoading(true);
+
+  try {
+    const response = await fetch('/api/contact', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ email }),
+    });
+
+    if (!response.ok) {
+      throw new Error('Failed to send email');
+    }
+
     toast({
       title: 'Message Sent!',
       description: "Thank you for reaching out. I'll get back to you soon.",
     });
     setEmail('');
-  };
+  } catch (error) {
+    toast({
+      title: 'Error',
+      description: 'Failed to send message. Please try again.',
+      variant: 'destructive',
+    });
+  } finally {
+    setIsLoading(false);
+  }
+};
 
   const socialLinks = [
-    { icon: Github, label: 'GitHub', url: '#' },
-    { icon: Linkedin, label: 'LinkedIn', url: '#' },
+    { icon: Github, label: 'GitHub', url: '' },
+    { icon: Linkedin, label: 'LinkedIn', url: 'https://www.linkedin.com/in/samuel-ebbah/' },
     { icon: Twitter, label: 'Twitter', url: '#' },
   ];
 
@@ -42,19 +67,29 @@ export default function ContactSection() {
         <Card className="max-w-md mx-auto mb-12">
           <CardContent className="p-6">
             <form onSubmit={handleSubmit} className="flex gap-2">
-              <Input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="Enter your email"
-                required
-                className="flex-1"
-                data-testid="input-email"
-              />
-              <Button type="submit" variant="default" data-testid="button-submit">
-                <Mail className="w-4 h-4" />
-              </Button>
-            </form>
+  <Input
+    type="email"
+    value={email}
+    onChange={(e) => setEmail(e.target.value)}
+    placeholder="Enter your email"
+    required
+    disabled={isLoading}
+    className="flex-1"
+    data-testid="input-email"
+  />
+  <Button 
+    type="submit" 
+    variant="default" 
+    disabled={isLoading}
+    data-testid="button-submit"
+  >
+    {isLoading ? (
+      <Loader className="w-4 h-4 animate-spin" />
+    ) : (
+      <Mail className="w-4 h-4" />
+    )}
+  </Button>
+</form>
           </CardContent>
         </Card>
 
@@ -62,8 +97,8 @@ export default function ContactSection() {
           <div>
             <h3 className="text-sm font-semibold text-foreground mb-4">Information</h3>
             <div className="space-y-2 text-sm text-muted-foreground">
-              <p>15 The Nar, Yio, N. 1424</p>
-              <p data-testid="text-phone">+001 (313) 343 478</p>
+              <p>Anaji, Takoradi</p>
+              <p data-testid="text-phone">+233 (059) 910 6577</p>
             </div>
           </div>
 

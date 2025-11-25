@@ -1,7 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import profileImage from '@assets/generated_images/professional_developer_headshot.png';
+import profileImage from '@assets/generated_images/headshot.jpg';
 import { BrushstrokeDecoration } from './BrushstrokeDecoration';
 
 export default function HeroSection() {
@@ -19,7 +19,7 @@ export default function HeroSection() {
           <div className="space-y-8">
             <div>
               <Badge variant="outline" className="mb-6 border-primary/50 text-primary">
-                10+ Years Experience
+                3+ Years Experience
               </Badge>
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
                 Crafting Apps, Automations, and{' '}
@@ -28,13 +28,13 @@ export default function HeroSection() {
             </div>
 
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Full-stack developer specializing in mobile and web applications with a passion for creating intuitive, high-performance solutions.
+              I am a Full-stack developer specializing in mobile and web applications with a passion for creating intuitive, high-performance solutions.
             </p>
 
             <div className="grid grid-cols-2 gap-8 pt-6">
               <div>
                 <div className="text-5xl font-bold text-foreground mb-2" data-testid="text-projects">
-                  285+
+                  30+
                 </div>
                 <div className="text-sm text-muted-foreground uppercase tracking-wider">
                   Projects
@@ -42,7 +42,7 @@ export default function HeroSection() {
               </div>
               <div>
                 <div className="text-5xl font-bold text-foreground mb-2" data-testid="text-clients">
-                  190+
+                  6+
                 </div>
                 <div className="text-sm text-muted-foreground uppercase tracking-wider">
                   Clients

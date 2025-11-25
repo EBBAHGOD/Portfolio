@@ -7,12 +7,12 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-muted-foreground text-sm">
             <span style={{ fontFamily: 'Poppins, sans-serif', fontStyle: 'italic' }} className="font-bold text-foreground">
-              Samuel
+              Samuel Ebbah Boadi Junior
             </span>{' '}
             ©2025. All Rights Reserved
           </div>
           <div className="text-muted-foreground text-sm">
-            Design by Pawlean Agency
+            Design by Samuel Ebbah
           </div>
         </div>
       </div>

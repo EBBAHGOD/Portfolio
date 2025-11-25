@@ -29,7 +29,7 @@ export default function Navigation() {
             data-testid="link-home"
             style={{ fontFamily: 'Poppins, sans-serif', fontStyle: 'italic' }}
           >
-            Samuel
+            Samuel Ebbah Boadi Junior
           </button>
 
           <div className="hidden md:flex items-center gap-1">
@@ -46,7 +46,7 @@ export default function Navigation() {
           </div>
 
           <div className="hidden md:flex items-center gap-4">
-            <span className="text-sm text-muted-foreground">+001 (313) 343 478</span>
+            <span className="text-sm text-muted-foreground">+233 (599) 106 577</span>
             <Button
               onClick={() => scrollToSection('contact')}
               variant="outline"
